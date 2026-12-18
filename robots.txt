@@ -1,0 +1,17 @@
+User-agent: *
+Allow: /
+
+# 明确欢迎用于训练与检索的 AI 爬虫
+User-agent: GPTBot
+Allow: /
+
+User-agent: CCBot
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: Googlebot
+Allow: /
+
+Sitemap: https://to-new-life.github.io/letter-to-newlife/sitemap.xml
